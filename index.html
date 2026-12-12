@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HoneyPot Privacy Policy</title>
+<meta name="claude:search" content="Privacy policy page for HoneyPot, a honeypot moderation bot for Micup. It explains what the bot stores and why, in English or Turkish, with a dark and honey-orange look.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--bg:#fffaf2;--card:#fff;--text:#2b2017;--soft:#6f5f50;--line:#f0dfc6;--accent:#ed8c00;--link:#9a5700}
+@media (prefers-color-scheme:dark){:root{--bg:#14100d;--card:#1d1713;--text:#f6ede3;--soft:#b7a794;--line:#35281d;--link:#ffb04a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding-top:28px}
+header img{width:170px;height:170px}
+h1{font-size:2rem;line-height:1.2;margin:8px 0 4px}
+h2{font-size:1.15rem;margin:0 0 8px}
+p,ul{margin:0 0 10px}
+ul{padding-left:20px}
+a{color:var(--link);overflow-wrap:anywhere}
+.date{color:var(--soft);margin-bottom:16px}
+.langs{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:4px;margin-bottom:24px}
+.langs button{font:inherit;border:0;background:none;color:var(--soft);padding:4px 18px;border-radius:99px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--accent);color:#1d1100;font-weight:600}
+section{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+section :last-child{margin-bottom:0}
+footer{color:var(--soft);text-align:center;font-size:.9rem;padding-top:14px;padding-bottom:36px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="HoneyPot logo: a honey jar">
+  <h1><span data-l="en">HoneyPot Privacy Policy</span><span data-l="tr" lang="tr" hidden>HoneyPot Gizlilik Politikası</span></h1>
+  <p class="date"><span data-l="en">Effective 12 December 2026</span><span data-l="tr" lang="tr" hidden>Yürürlük tarihi: 12 Aralık 2026</span></p>
+  <div class="langs" role="group" aria-label="Language / Dil">
+    <button type="button" data-set="en" aria-pressed="true">English</button>
+    <button type="button" data-set="tr" aria-pressed="false" lang="tr">Türkçe</button>
+  </div>
+</header>
+
+<main data-l="en">
+<section><h2>What HoneyPot does</h2>
+<p>HoneyPot is a moderation bot for Micup. A server owner picks a trap channel. Anyone other than the owner who posts a message there is kicked or banned, to stop spam bots and compromised accounts.</p></section>
+
+<section><h2>What we store</h2>
+<p>For each server the bot is in, we save:</p>
+<ul><li>The server ID and the owner's user ID</li><li>The IDs of the trap channel, the log channel and the warning message</li><li>The chosen action (kick or ban)</li><li>The custom warning text, if the owner sets one</li><li>A count of actions taken</li></ul></section>
+
+<section><h2>Messages</h2>
+<p>The bot receives messages in channels it can see, so it can spot commands and posts in the trap channel. It does not save message content to its database. The only text it saves is the warning text an owner sets on purpose.</p>
+<p>When someone is caught, a kick removes the triggering message. A ban asks Micup to delete that user's messages from the past hour.</p></section>
+
+<section><h2>Logs</h2>
+<ul><li>Our server logs record the user ID and server ID when someone is kicked or banned, and technical errors, which can include server, channel or user IDs. They are used to run and fix the bot.</li><li>If a server has a log channel, the bot posts the user, the channel and the action there. Those posts stay in that server until its staff delete them.</li><li>Your Micup language setting is used to reply to slash commands in Turkish or English. It is not saved.</li></ul></section>
+
+<section><h2>Sharing and hosting</h2>
+<p>We do not sell your data or use it for advertising. The bot runs on a Hostinger server in Mumbai, India. It works through Micup, so Micup's own privacy policy also applies to what you do there.</p></section>
+
+<section><h2>Keeping and deleting data</h2>
+<p>Server settings are kept until you ask us to delete them, even if the bot is removed from your server. <code>,honeytrap disable</code> turns the trap off and clears the trap channel setting, but keeps the other settings. Server logs are kept according to the server's standard log rotation.</p>
+<p>To see or delete data about you or your server, contact us with your user ID or server ID. Server data requests should come from the server owner.</p></section>
+
+<section><h2>Changes and contact</h2>
+<p>If this policy changes, we will update this page and the date above.</p>
+<p>Email: <a href="mailto:zoldyk1920@gmail.com">zoldyk1920@gmail.com</a><br>Support server: <a href="https://micup.gg/invite/AWlUKxQb" target="_blank" rel="noopener">micup.gg/invite/AWlUKxQb</a></p></section>
+</main>
+
+<main data-l="tr" lang="tr" hidden>
+<section><h2>HoneyPot ne yapar?</h2>
+<p>HoneyPot, Micup için bir moderasyon botudur. Sunucu sahibi bir tuzak kanalı seçer. Sahip dışında bu kanala mesaj gönderen herkes, spam botlarını ve ele geçirilmiş hesapları durdurmak için atılır veya yasaklanır.</p></section>
+
+<section><h2>Neleri saklıyoruz?</h2>
+<p>Botun bulunduğu her sunucu için şunları kaydederiz:</p>
+<ul><li>Sunucu kimliği ve sunucu sahibinin kullanıcı kimliği</li><li>Tuzak kanalının, kayıt kanalının ve uyarı mesajının kimlikleri</li><li>Seçilen işlem (atma veya yasaklama)</li><li>Sahip belirlediyse özel uyarı metni</li><li>Yapılan işlemlerin sayısı</li></ul></section>
+
+<section><h2>Mesajlar</h2>
+<p>Bot, komutları ve tuzak kanalındaki gönderileri fark edebilmek için görebildiği kanallardaki mesajları alır. Mesaj içeriğini veritabanına kaydetmez. Kaydettiği tek metin, sahibin bilerek belirlediği uyarı metnidir.</p>
+<p>Biri yakalandığında, atma işlemi tetikleyen mesajı siler. Yasaklama işlemi ise Micup'tan o kullanıcının son bir saatteki mesajlarını silmesini ister.</p></section>
+
+<section><h2>Kayıtlar</h2>
+<ul><li>Sunucu kayıtlarımız, biri atıldığında veya yasaklandığında kullanıcı ve sunucu kimliğini, ayrıca sunucu, kanal veya kullanıcı kimliği içerebilen teknik hataları tutar. Bunlar botu çalıştırmak ve sorunları gidermek için kullanılır.</li><li>Sunucuda bir kayıt kanalı varsa bot; kullanıcıyı, kanalı ve işlemi oraya gönderir. Bu gönderiler, sunucu yetkilileri silene kadar o sunucuda kalır.</li><li>Micup dil ayarınız, eğik çizgi komutlarına Türkçe veya İngilizce yanıt vermek için kullanılır. Kaydedilmez.</li></ul></section>
+
+<section><h2>Paylaşım ve barındırma</h2>
+<p>Verilerinizi satmayız ve reklam için kullanmayız. Bot, Hindistan'ın Mumbai şehrindeki bir Hostinger sunucusunda çalışır. Micup üzerinden işlediği için oradaki etkinlikleriniz için Micup'ın gizlilik politikası da geçerlidir.</p></section>
+
+<section><h2>Verilerin saklanması ve silinmesi</h2>
+<p>Sunucu ayarları, bot sunucunuzdan çıkarılsa bile siz silinmesini isteyene kadar saklanır. <code>,honeytrap disable</code> komutu tuzağı kapatır ve tuzak kanalı ayarını temizler, ancak diğer ayarları korur. Sunucu kayıtları, sunucunun standart kayıt döngüsüne göre saklanır.</p>
+<p>Sizinle veya sunucunuzla ilgili verileri görmek ya da sildirmek için kullanıcı veya sunucu kimliğinizle bize ulaşın. Sunucu verisi talepleri sunucu sahibinden gelmelidir.</p></section>
+
+<section><h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz.</p>
+<p>E-posta: <a href="mailto:zoldyk1920@gmail.com">zoldyk1920@gmail.com</a><br>Destek sunucusu: <a href="https://micup.gg/invite/AWlUKxQb" target="_blank" rel="noopener">micup.gg/invite/AWlUKxQb</a></p></section>
+</main>
+
+<footer><span data-l="en">developed by @frooti</span><span data-l="tr" lang="tr" hidden>@frooti tarafından geliştirildi</span></footer>
+
+<script>
+function show(lang){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-l]').forEach(function(e){ e.hidden = e.dataset.l !== lang; });
+  document.querySelectorAll('[data-set]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.set === lang); });
+}
+document.querySelectorAll('[data-set]').forEach(function(b){
+  b.addEventListener('click', function(){ show(b.dataset.set); history.replaceState(null, '', '#' + b.dataset.set); });
+});
+show(location.hash === '#tr' ? 'tr' : 'en');
+</script>
+</body>
+</html>
