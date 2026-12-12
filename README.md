@@ -1,4 +1,4 @@
-# 🪣 HONEYPOT
+# 🍯 HONEYPOT
 
 ### ✦ Protect Your Server. Catch the Bots. ✦
 
